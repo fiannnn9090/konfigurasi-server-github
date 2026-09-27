@@ -1,0 +1,19 @@
+server {
+    listen 80;
+    server_name webmail.nim.local;
+    root /var/lib/roundcube;
+    index index.php;
+
+    location / {
+        try_files $uri $uri/ /index.php?$args;
+    }
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.5-fpm.sock;
+    }
+
+    location ~ /\.ht {
+        deny all;
+    }
+}

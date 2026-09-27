@@ -1,0 +1,7 @@
+//
+// Do any local configuration here
+//
+zone "nim.local" {
+    type master;
+    file "/etc/bind/db.nim.local";
+};

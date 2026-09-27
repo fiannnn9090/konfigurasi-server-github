@@ -1,0 +1,19 @@
+server {
+    listen 80;
+    server_name admin.nim.local;
+    root /var/www/admin.nim.local;
+    index index.php;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.5-fpm.sock;
+    }
+
+    location ~ /\.ht {
+        deny all;
+    }
+}

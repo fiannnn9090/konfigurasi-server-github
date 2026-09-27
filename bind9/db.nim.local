@@ -1,0 +1,17 @@
+;
+; BIND data file for nim.local
+;
+$TTL    604800
+@       IN      SOA     nim.local. admin.nim.local. (
+                              4         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      server-a11202214514.nim.local.
+@       IN      A       192.168.45.14
+server-a11202214514 IN A 192.168.45.14
+admin   IN      A       192.168.45.14
+www     IN      A       192.168.45.14
+webmail IN A 192.168.45.14
