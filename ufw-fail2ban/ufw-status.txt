@@ -12,6 +12,7 @@ To                         Action      From
 25/tcp                     ALLOW IN    Anywhere                  
 143/tcp                    ALLOW IN    Anywhere                  
 110/tcp                    ALLOW IN    Anywhere                  
+53                         ALLOW IN    Anywhere                  
 22/tcp (OpenSSH (v6))      ALLOW IN    Anywhere (v6)             
 80/tcp (v6)                ALLOW IN    Anywhere (v6)             
 21/tcp (v6)                ALLOW IN    Anywhere (v6)             
@@ -19,4 +20,5 @@ To                         Action      From
 25/tcp (v6)                ALLOW IN    Anywhere (v6)             
 143/tcp (v6)               ALLOW IN    Anywhere (v6)             
 110/tcp (v6)               ALLOW IN    Anywhere (v6)             
+53 (v6)                    ALLOW IN    Anywhere (v6)             
 
